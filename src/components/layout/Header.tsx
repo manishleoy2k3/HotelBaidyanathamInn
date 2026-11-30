@@ -16,7 +16,7 @@ export function Header() {
   const whatsAppUrl = getWhatsAppUrl();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gold/20 bg-deep-green/95 text-ivory backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-border bg-stone/95 text-charcoal backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -48,8 +48,8 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-[15px] font-medium tracking-wide transition-colors hover:text-gold",
-                  active ? "text-gold" : "text-ivory/90"
+                  "text-base font-medium tracking-wide transition-colors hover:text-gold-hover lg:text-[17px]",
+                  active ? "font-semibold text-gold-hover" : "text-charcoal"
                 )}
               >
                 {item.label}

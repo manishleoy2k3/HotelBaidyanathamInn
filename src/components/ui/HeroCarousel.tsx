@@ -53,21 +53,16 @@ export function HeroCarousel({
             }`}
             aria-hidden={!isActive}
           >
-            {/* Blurred ambient fill so mixed aspect-ratio photos have no harsh bars */}
-            <Image
-              src={image.src}
-              alt=""
-              fill
-              aria-hidden="true"
-              className="scale-110 object-cover opacity-30 blur-xl"
-            />
-            {/* Full uncropped image */}
             <Image
               src={image.src}
               alt={image.alt}
               fill
               priority={idx === 0}
-              className="object-contain opacity-85"
+              className={
+                image.category === "Restaurant"
+                  ? "object-contain p-4 sm:p-8"
+                  : "object-cover"
+              }
             />
           </div>
         );
