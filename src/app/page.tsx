@@ -112,14 +112,14 @@ export default function HomePage() {
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/rooms"
-              className="inline-flex items-center gap-2 rounded-full border border-forest px-6 py-3 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-ivory"
+              className="inline-flex items-center gap-2 rounded-full border border-sage px-6 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-sage-bg"
             >
               <span>View Rooms &amp; Accommodation</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <a
               href={`tel:${hotelConfig.receptionPhone}`}
-              className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-deep-green"
+              className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-gold-hover"
             >
               <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
               <span>Contact Reception</span>
@@ -178,11 +178,11 @@ export default function HomePage() {
       </section>
 
       {/* In-House Restaurant */}
-      <section className="bg-deep-green py-20 text-ivory">
+      <section className="bg-sage-bg py-16 text-charcoal">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <FadeIn className="flex justify-center">
-              <div className="relative aspect-square w-full max-w-sm overflow-hidden rounded-xl border border-gold/40 bg-white shadow-lg">
+              <div className="relative aspect-square w-full max-w-sm overflow-hidden rounded-xl border border-border bg-white shadow-md">
                 <Image
                   src={hotelConfig.restaurant.logo}
                   alt={hotelConfig.restaurant.name}
@@ -192,22 +192,22 @@ export default function HomePage() {
               </div>
             </FadeIn>
             <FadeIn delay={0.1} className="space-y-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-hover">
                 {hotelConfig.restaurant.type}
               </p>
-              <h2 className="font-serif text-3xl font-semibold text-ivory sm:text-4xl">
+              <h2 className="font-serif text-3xl font-semibold text-charcoal sm:text-4xl">
                 {hotelConfig.restaurant.name}
               </h2>
-              <p className="text-base leading-relaxed text-ivory/85">
+              <p className="text-base leading-relaxed text-charcoal/85">
                 {hotelConfig.restaurant.description}
               </p>
-              <p className="text-sm text-ivory/75">
+              <p className="text-sm text-muted">
                 Enjoy freshly prepared meals in a welcoming family setting or
                 request convenient in-room dining during your stay.
               </p>
               <a
                 href={`tel:${hotelConfig.receptionPhone}`}
-                className="inline-flex items-center gap-2 rounded-full border border-gold/60 px-6 py-3 text-sm font-medium text-gold transition-colors hover:bg-gold hover:text-deep-green"
+                className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-gold-hover"
               >
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 <span>Enquire About Dining</span>
@@ -256,7 +256,7 @@ export default function HomePage() {
       </section>
 
       {/* Location & Contact CTA */}
-      <section className="bg-white py-20">
+      <section className="bg-white py-12 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <FadeIn className="space-y-5">

@@ -38,7 +38,7 @@ export function HeroCarousel({
 
   return (
     <section
-      className="relative flex min-h-[75vh] cursor-pointer select-none items-center overflow-hidden bg-deep-green text-ivory"
+      className="relative flex min-h-[75vh] cursor-pointer select-none items-center overflow-hidden bg-stone text-white"
       onClick={nextSlide}
       aria-roledescription="carousel"
       aria-label="Hotel showcase"
@@ -74,7 +74,7 @@ export function HeroCarousel({
       })}
 
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-deep-green/80 via-deep-green/40 to-deep-green/25"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/75 via-charcoal/30 to-charcoal/15"
         aria-hidden="true"
       />
 
@@ -98,7 +98,7 @@ export function HeroCarousel({
               prevSlide();
             }}
             aria-label="Previous image"
-            className="absolute left-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-deep-green/50 p-2 text-ivory/90 backdrop-blur-sm transition hover:bg-deep-green/80 hover:text-ivory focus:outline-none focus:ring-2 focus:ring-gold sm:left-6"
+            className="absolute left-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-ivory/80 p-2 text-charcoal shadow-sm backdrop-blur-sm transition hover:bg-ivory focus:outline-none focus:ring-2 focus:ring-gold sm:left-6"
           >
             <ChevronLeft className="h-6 w-6" aria-hidden="true" />
           </button>
@@ -110,13 +110,13 @@ export function HeroCarousel({
               nextSlide();
             }}
             aria-label="Next image"
-            className="absolute right-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-deep-green/50 p-2 text-ivory/90 backdrop-blur-sm transition hover:bg-deep-green/80 hover:text-ivory focus:outline-none focus:ring-2 focus:ring-gold sm:right-6"
+            className="absolute right-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-ivory/80 p-2 text-charcoal shadow-sm backdrop-blur-sm transition hover:bg-ivory focus:outline-none focus:ring-2 focus:ring-gold sm:right-6"
           >
             <ChevronRight className="h-6 w-6" aria-hidden="true" />
           </button>
 
           <div
-            className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2 rounded-full bg-deep-green/50 px-3 py-1.5 backdrop-blur-sm"
+            className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2 rounded-full bg-ivory/80 px-3 py-1.5 shadow-sm backdrop-blur-sm"
             onClick={(e) => e.stopPropagation()}
           >
             {images.map((image, idx) => (
@@ -128,8 +128,8 @@ export function HeroCarousel({
                 aria-current={idx === currentIndex ? "true" : undefined}
                 className={`h-2 rounded-full transition-all focus:outline-none focus:ring-2 focus:ring-gold ${
                   idx === currentIndex
-                    ? "w-6 bg-gold"
-                    : "w-2 bg-ivory/60 hover:bg-ivory"
+                    ? "w-6 bg-gold-hover"
+                    : "w-2 bg-charcoal/35 hover:bg-charcoal/70"
                 }`}
               />
             ))}

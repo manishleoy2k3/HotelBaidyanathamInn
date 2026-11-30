@@ -1,21 +1,50 @@
 @import "tailwindcss";
 
+:root {
+  --background: #F7F5EF;
+  --background-white: #FFFFFF;
+  --background-sage: #E8ECE5;
+  --background-stone: #EAE7DE;
+
+  --foreground: #29332D;
+  --muted-text: #73766F;
+
+  --primary: #B99A68;
+  --primary-hover: #A88756;
+  --sage: #A7B3A0;
+
+  --border: #DDDCD3;
+
+  --deep-green: #35483D;
+}
+
 @theme {
-  --color-forest: #263B32;
-  --color-deep-green: #192B24;
-  --color-gold: #C5A36A;
   --color-ivory: #F7F5EF;
-  --color-charcoal: #282A27;
+  --color-white: #FFFFFF;
+  --color-sage-bg: #E8ECE5;
+  --color-stone: #EAE7DE;
+
+  --color-charcoal: #29332D;
+  --color-muted: #73766F;
+
+  --color-gold: #B99A68;
+  --color-gold-hover: #A88756;
+  --color-sage: #A7B3A0;
+
+  --color-border: #DDDCD3;
+
+  --color-deep-green: #35483D;
+  --color-forest: #35483D;
 
   --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #F7F5EF;
-    color: #282A27;
+    background-color: var(--background);
+    color: var(--foreground);
     font-size: 16px;
   }
 
@@ -27,8 +56,8 @@
 
   body {
     font-family: var(--font-sans);
-    background-color: #F7F5EF;
-    color: #282A27;
+    background-color: var(--background);
+    color: var(--foreground);
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

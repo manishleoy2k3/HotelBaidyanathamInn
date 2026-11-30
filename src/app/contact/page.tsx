@@ -16,7 +16,7 @@ export default function ContactPage() {
 
   return (
     <div className="pb-20">
-      <section className="bg-deep-green py-16 text-ivory sm:py-20">
+      <section className="border-b border-border bg-sage-bg py-14 text-charcoal sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">
             Contact &amp; Location
@@ -24,7 +24,7 @@ export default function ContactPage() {
           <h1 className="mt-3 font-serif text-4xl font-semibold sm:text-5xl lg:text-6xl">
             We Look Forward to Welcoming You
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-ivory/85 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-charcoal/80 sm:text-xl">
             Reach out to our reception desk for room enquiries, travel
             assistance, or directions to the hotel.
           </p>
@@ -79,7 +79,7 @@ export default function ContactPage() {
                       href={whatsAppUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-ivory hover:bg-deep-green"
+                      className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-charcoal hover:bg-gold-hover"
                     >
                       <WhatsAppIcon className="h-4 w-4 text-gold" />
                       <span>WhatsApp Enquiry</span>

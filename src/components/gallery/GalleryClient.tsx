@@ -84,7 +84,7 @@ export function GalleryClient() {
             className={cn(
               "rounded-full px-4 py-2 text-sm font-medium transition-colors",
               selectedCategory === cat
-                ? "bg-forest text-ivory"
+                ? "bg-gold text-charcoal font-semibold"
                 : "border border-forest/20 bg-white text-charcoal hover:border-forest/50"
             )}
           >
@@ -108,7 +108,7 @@ export function GalleryClient() {
               fill
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-deep-green/90 via-deep-green/40 to-transparent p-4 text-ivory opacity-0 transition-opacity group-hover:opacity-100">
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-transparent p-4 text-white opacity-0 transition-opacity group-hover:opacity-100">
               <p className="text-xs uppercase tracking-wider text-gold">
                 {img.category}
               </p>
@@ -124,7 +124,7 @@ export function GalleryClient() {
           role="dialog"
           aria-modal="true"
           aria-label={activeImage.title}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-deep-green/95 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-charcoal/95 p-4 backdrop-blur-sm"
         >
           <button
             type="button"

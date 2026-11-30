@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function GalleryPage() {
   return (
     <div className="pb-20">
-      <section className="bg-deep-green py-16 text-ivory sm:py-20">
+      <section className="border-b border-border bg-sage-bg py-14 text-charcoal sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">
             Photo Gallery
@@ -19,7 +19,7 @@ export default function GalleryPage() {
           <h1 className="mt-3 font-serif text-4xl font-semibold sm:text-5xl lg:text-6xl">
             Inside {hotelConfig.name}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-ivory/85 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-charcoal/80 sm:text-xl">
             Explore our reception, lobby, guest rooms, and in-house restaurant
             branding.
           </p>

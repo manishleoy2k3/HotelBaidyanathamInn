@@ -190,7 +190,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status.type === "submitting"}
-        className="inline-flex items-center gap-2 rounded-full bg-forest px-7 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-deep-green disabled:opacity-60"
+        className="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-gold-hover disabled:opacity-60"
       >
         <Send className="h-4 w-4 text-gold" aria-hidden="true" />
         <span>

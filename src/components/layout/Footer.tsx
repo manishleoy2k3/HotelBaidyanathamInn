@@ -10,25 +10,25 @@ export function Footer() {
   const whatsAppUrl = getWhatsAppUrl();
 
   return (
-    <footer className="border-t border-gold/20 bg-deep-green text-ivory">
-      <div className="mx-auto max-w-7xl px-4 pb-24 pt-14 sm:px-6 sm:pb-20 lg:px-8">
+    <footer className="border-t border-border bg-stone text-charcoal">
+      <div className="mx-auto max-w-7xl px-4 pb-20 pt-14 sm:px-6 sm:pb-16 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
-            <div className="relative h-36 w-36 overflow-hidden rounded-lg bg-white shadow-sm">
+            <div className="relative h-32 w-32 overflow-hidden">
               <Image
                 src={hotelConfig.branding.logo}
                 alt={`${hotelConfig.name} logo`}
                 fill
-                className="object-contain p-1"
+                className="object-contain mix-blend-multiply"
               />
             </div>
-            <p className="font-serif text-xl text-gold">
+            <p className="font-serif text-xl text-gold-hover">
               {hotelConfig.tagline}
             </p>
           </div>
 
           <div>
-            <h2 className="font-serif text-xl font-semibold text-gold">
+            <h2 className="font-serif text-xl font-semibold text-charcoal">
               Quick Links
             </h2>
             <ul className="mt-4 space-y-2.5 text-base">
@@ -36,7 +36,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-ivory/85 transition-colors hover:text-gold"
+                    className="text-charcoal/80 transition-colors hover:text-gold-hover"
                   >
                     {link.label}
                   </Link>
@@ -46,37 +46,37 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="font-serif text-xl font-semibold text-gold">
+            <h2 className="font-serif text-xl font-semibold text-charcoal">
               Contact &amp; Location
             </h2>
-            <ul className="mt-4 space-y-3 text-base text-ivory/85">
+            <ul className="mt-4 space-y-3 text-base text-charcoal/85">
               <li className="flex items-start gap-2.5">
                 <MapPin
-                  className="mt-0.5 h-4 w-4 shrink-0 text-gold"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-gold-hover"
                   aria-hidden="true"
                 />
                 <span>{hotelConfig.address}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone
-                  className="h-4 w-4 shrink-0 text-gold"
+                  className="h-4 w-4 shrink-0 text-gold-hover"
                   aria-hidden="true"
                 />
                 <a
                   href={`tel:${hotelConfig.receptionPhone}`}
-                  className="hover:text-gold transition-colors"
+                  className="transition-colors hover:text-gold-hover"
                 >
                   {hotelConfig.receptionPhoneDisplay}
                 </a>
               </li>
               {whatsAppUrl && (
                 <li className="flex items-center gap-2.5">
-                  <WhatsAppIcon className="h-4 w-4 shrink-0 text-gold" />
+                  <WhatsAppIcon className="h-4 w-4 shrink-0 text-[#128C7E]" />
                   <a
                     href={whatsAppUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-gold transition-colors"
+                    className="transition-colors hover:text-gold-hover"
                   >
                     WhatsApp Us
                   </a>
@@ -87,7 +87,7 @@ export function Footer() {
                   href={hotelConfig.maps.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block text-gold underline underline-offset-4 hover:text-ivory"
+                  className="inline-block font-medium text-gold-hover underline decoration-gold underline-offset-4 hover:text-charcoal"
                 >
                   Get Directions on Google Maps
                 </a>
@@ -96,25 +96,25 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="font-serif text-xl font-semibold text-gold">
+            <h2 className="font-serif text-xl font-semibold text-charcoal">
               In-House Dining
             </h2>
-            <div className="mt-4 space-y-3 text-base text-ivory/85">
+            <div className="mt-4 space-y-3 text-base text-charcoal/85">
               <div className="flex items-start gap-2.5">
                 <UtensilsCrossed
-                  className="mt-0.5 h-5 w-5 shrink-0 text-gold"
+                  className="mt-0.5 h-5 w-5 shrink-0 text-gold-hover"
                   aria-hidden="true"
                 />
                 <div>
-                  <p className="font-medium text-ivory">
+                  <p className="font-medium text-charcoal">
                     {hotelConfig.restaurant.name}
                   </p>
-                  <p className="text-ivory/75">
+                  <p className="text-muted">
                     {hotelConfig.restaurant.type}
                   </p>
                 </div>
               </div>
-              <p className="text-sm leading-relaxed text-ivory/75">
+              <p className="text-sm leading-relaxed text-muted">
                 Indian, Continental and local cuisine served fresh for our
                 guests.
               </p>
@@ -122,7 +122,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-sm text-ivory/75 sm:flex-row sm:pr-20">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 text-sm text-muted sm:flex-row sm:pr-20">
           <p>
             &copy; {currentYear} {hotelConfig.name}. All rights reserved.
           </p>
