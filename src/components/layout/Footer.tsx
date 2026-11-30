@@ -11,7 +11,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-gold/20 bg-deep-green text-ivory">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pb-24 pt-14 sm:px-6 sm:pb-20 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <div className="relative h-36 w-36 overflow-hidden rounded-lg bg-white shadow-sm">
@@ -122,7 +122,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-sm text-ivory/75 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-sm text-ivory/75 sm:flex-row sm:pr-20">
           <p>
             &copy; {currentYear} {hotelConfig.name}. All rights reserved.
           </p>
