@@ -14,6 +14,7 @@ import { facilityGroups } from "@/config/facilities";
 import { galleryImages, roomPhotos } from "@/config/gallery";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 import { ContactActions } from "@/components/ui/ContactActions";
+import { HeroCarousel } from "@/components/ui/HeroCarousel";
 
 const iconMap = {
   bed: BedDouble,
@@ -28,29 +29,7 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative flex min-h-[75vh] items-center bg-deep-green text-ivory">
-        <Image
-          src={hotelConfig.branding.heroImage}
-          alt={`${hotelConfig.name} reception and entrance`}
-          fill
-          priority
-          className="object-cover opacity-75"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-deep-green/80 via-deep-green/40 to-deep-green/25"
-          aria-hidden="true"
-        />
-        <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-4">
-            <h1 className="font-serif text-5xl font-semibold leading-tight tracking-tight text-ivory drop-shadow-sm sm:text-6xl lg:text-7xl">
-              Atithi Devo Bhava:
-            </h1>
-            <p className="font-serif text-2xl text-gold drop-shadow-sm sm:text-3xl lg:text-4xl">
-              &mdash; A warm welcome to our hotel!
-            </p>
-          </div>
-        </div>
-      </section>
+      <HeroCarousel images={galleryImages} />
 
       {/* About Introduction */}
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
