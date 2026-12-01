@@ -106,7 +106,7 @@ export function Header() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            className="rounded-md p-2 text-ivory hover:bg-forest focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+            className="rounded-md p-2 text-charcoal hover:bg-charcoal/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
           >
             {mobileOpen ? (
               <X className="h-6 w-6" aria-hidden="true" />
@@ -120,7 +120,7 @@ export function Header() {
       {mobileOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-gold/20 bg-deep-green px-4 pb-6 pt-4 lg:hidden"
+          className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-gold/20 bg-deep-green px-4 pb-6 pt-4 lg:hidden"
         >
           <nav aria-label="Mobile Navigation" className="flex flex-col gap-2">
             {primaryNav.map((item) => {

@@ -130,7 +130,7 @@ export function GalleryClient() {
             type="button"
             onClick={closeLightbox}
             aria-label="Close lightbox"
-            className="absolute right-4 top-4 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green"
+            className="absolute right-4 top-4 z-10 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green"
           >
             <X className="h-6 w-6" aria-hidden="true" />
           </button>
@@ -139,7 +139,7 @@ export function GalleryClient() {
             type="button"
             onClick={showPrev}
             aria-label="Previous image"
-            className="absolute left-3 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green sm:left-6"
+            className="absolute left-3 z-10 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green sm:left-6"
           >
             <ChevronLeft className="h-6 w-6" aria-hidden="true" />
           </button>
@@ -165,7 +165,7 @@ export function GalleryClient() {
             type="button"
             onClick={showNext}
             aria-label="Next image"
-            className="absolute right-3 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green sm:right-6"
+            className="absolute right-3 z-10 rounded-full bg-forest/80 p-2.5 text-ivory hover:bg-gold hover:text-deep-green sm:right-6"
           >
             <ChevronRight className="h-6 w-6" aria-hidden="true" />
           </button>

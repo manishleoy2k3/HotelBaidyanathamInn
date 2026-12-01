@@ -38,7 +38,7 @@ export function HeroCarousel({
 
   return (
     <section
-      className="relative flex min-h-[82vh] w-full cursor-pointer select-none items-center overflow-hidden bg-stone text-white sm:min-h-[85vh]"
+      className="relative flex min-h-[75dvh] w-full cursor-pointer select-none items-center overflow-hidden bg-stone text-white sm:min-h-[85vh]"
       onClick={nextSlide}
       aria-roledescription="carousel"
       aria-label="Hotel showcase"
@@ -77,7 +77,7 @@ export function HeroCarousel({
 
       <div className="pointer-events-none relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="max-w-3xl space-y-4">
-          <h1 className="font-serif text-5xl font-semibold leading-tight tracking-tight text-ivory drop-shadow-sm sm:text-6xl lg:text-7xl">
+          <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-ivory drop-shadow-sm sm:text-6xl lg:text-7xl">
             Atithi Devo Bhava:
           </h1>
           <p className="font-serif text-2xl text-gold drop-shadow-sm sm:text-3xl lg:text-4xl">

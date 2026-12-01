@@ -81,7 +81,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-charcoal hover:bg-gold-hover"
                     >
-                      <WhatsAppIcon className="h-4 w-4 text-gold" />
+                      <WhatsAppIcon className="h-4 w-4 text-charcoal" />
                       <span>WhatsApp Enquiry</span>
                     </a>
                   </li>
